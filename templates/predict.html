@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Productivity Prediction</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+    <style>
+        body {
+            background-image: url('/static/Plant\ Shadow\ Silhouette.png');
+            background-size: cover;
+            background-repeat: no-repeat;
+            color: white;
+        }
+        .container {
+            margin-top: 50px;
+        }
+        input[type="text"] {
+            background-color: white;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-dark bg-dark">
+        <a class="navbar-brand">Employee Productivity Prediction Using ML</a>
+        <div>
+            <a class="btn btn-info" href="/">Home</a>
+            <a class="btn btn-info" href="/about">About</a>
+            <a class="btn btn-info" href="/predict">Predict</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <form action="/submit" method="POST">
+            <div class="form-row">
+                <div class="col"><input type="text" class="form-control" name="quarter" placeholder="Quarter"></div>
+                <div class="col"><input type="text" class="form-control" name="department" placeholder="Department"></div>
+            </div><br>
+            <div class="form-row">
+                <div class="col"><input type="text" class="form-control" name="day" placeholder="Day"></div>
+                <div class="col"><input type="text" class="form-control" name="team" placeholder="Team"></div>
+            </div><br>
+            <div class="form-row">
+                <div class="col"><input type="text" class="form-control" name="targeted_productivity" placeholder="Targeted Productivity"></div>
+                <div class="col"><input type="text" class="form-control" name="smv" placeholder="SMV"></div>
+            </div><br>
+            <div class="form-row">
+                <div class="col"><input type="text" class="form-control" name="over_time" placeholder="Over Time"></div>
+                <div class="col"><input type="text" class="form-control" name="incentive" placeholder="Incentive"></div>
+            </div><br>
+            <div class="form-row">
+                <div class="col"><input type="text" class="form-control" name="idle_time" placeholder="Idle Time"></div>
+                <div class="col"><input type="text" class="form-control" name="idle_men" placeholder="Idle Men"></div>
+            </div><br>
+            <div class="form-row">
+                <div class="col"><input type="text" class="form-control" name="no_of_style_change" placeholder="Style Changes"></div>
+                <div class="col"><input type="text" class="form-control" name="no_of_workers" placeholder="No. of Workers"></div>
+            </div><br>
+            <div class="form-group">
+                <input type="text" class="form-control" name="month" placeholder="Month">
+            </div>
+            <button type="submit" class="btn btn-success btn-block">SUBMIT</button>
+        </form>
+    </div>
+</body>
+</html>
